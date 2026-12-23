@@ -103,6 +103,12 @@ npm install -g @knocklabs/cli
 export KNOCK_SERVICE_TOKEN=<your-token>
 ```
 
+If you use a coding agent, install the current [Knock skills](https://github.com/knocklabs/skills) for your user account, so that no copy is added to this repository:
+
+```bash
+npx skills add knocklabs/skills --global
+```
+
 Pull the latest resources:
 
 ```bash
